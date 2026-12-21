@@ -1,5 +1,9 @@
 # Synthetic Student Generator
 
+![Status: Deprecated](https://img.shields.io/badge/status-deprecated%20%C2%B7%202026--12--20-lightgrey)
+
+> **Deprecated on December 20, 2026.** This experiment is no longer maintained, and its hosted demo has been shut down. It was built on LLM models that newer releases have since replaced. The code stays here for reference. Write-up: https://labs.jking.ai/projects/synthetic-student-generator
+
 **One-line summary:** Generate realistic student writing samples for grading calibration — in seconds, not hours. A web application that produces calibration sets of rubric-aligned student work across proficiency levels using LLM-driven personas.
 
 ---
@@ -37,8 +41,8 @@ Teachers need to calibrate their grading against rubrics, but obtaining a divers
 3. **Quality Differentiation:** Generated samples are distinguishable by proficiency level -- a reader should be able to rank four samples (Below, Approaching, Proficient, Exemplary) in the correct order at least 80% of the time. All 4 templates produce distinguishable quality across levels.
 4. **Persona Consistency:** Samples generated with the same persona specification exhibit consistent voice and error patterns across multiple generations.
 5. **Structured Output:** Every LLM response conforms to the defined JSON schema with zero parsing failures in the happy path.
-6. **Deployable:** The backend runs on Cloud Run and the frontend is hosted on Firebase Hosting, both accessible via public URLs.
-7. **Portfolio-Ready:** The project README, architecture docs, and live demo clearly communicate the engineering decisions to a technical reviewer.
+6. **Deployable:** The backend is built for Cloud Run and the frontend for Firebase Hosting.
+7. **Portfolio-Ready:** The project README and architecture docs clearly communicate the engineering decisions to a technical reviewer.
 
 ## Security & Cost Protection
 
