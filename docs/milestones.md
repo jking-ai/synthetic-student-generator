@@ -177,7 +177,7 @@
 #### 3.5 Project Documentation
 
 **Acceptance criteria:**
-- `README.md` at the project root is updated with: live demo links (Cloud Run API + Firebase frontend), screenshots or sample output, setup instructions for local development, and a "Technical Highlights" section calling out structured output, persona engineering, freeform rubric parsing, and calibration set generation
+- `README.md` at the project root is updated with: screenshots or sample output, setup instructions for local development, and a "Technical Highlights" section calling out structured output, persona engineering, freeform rubric parsing, and calibration set generation
 - All four planning docs (README.md, architecture.md, api-contracts.md, milestones.md) remain accurate and reflect the final implementation
 - Code includes docstrings on all public functions and classes
 

@@ -3,7 +3,7 @@
 ## Base URL
 
 - **Local development:** `http://localhost:8000`
-- **Production:** `https://synthetic-student-generator-<hash>-uc.a.run.app`
+- **Your deployment:** `https://synthetic-student-generator-<hash>-uc.a.run.app`
 
 All endpoints are prefixed with `/api/v1`.
 
